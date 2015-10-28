@@ -30,6 +30,7 @@ Semantics:
 - modifiers I, L and O can be combined
 
 VW parameters with special handling:
+
 ALWAYS:
 - `-c --cache` is always added for speedup
 
